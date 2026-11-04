@@ -1,4 +1,4 @@
-### Hi, I'm Ellie 
+### Hi
 
 University of Chicago · Computer Science + Statistics 
 
