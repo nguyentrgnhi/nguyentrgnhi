@@ -3,7 +3,7 @@
 
 Statistics + Computer Science at the University of Chicago. 
 
-Currently building RL environments and training/evaluation infrastructure at Maingen (YC S26).
+Currently building RL environments and training/evaluation infrastructure as an Intern at Maingen (YC S26).
 
 **[green-space-satellite](https://github.com/nguyentrgnhi/green-space-satellite)** —
 NDVI over Landsat-8 and Sentinel-2 imagery across Vietnamese cities, 2016-2021. I validated
