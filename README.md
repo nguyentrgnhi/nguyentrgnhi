@@ -1,8 +1,7 @@
 
 # Nhi (Ellie) Nguyen
 
-Statistics + Computer Science at the University of Chicago. I like problems where
-you can check whether the answer is actually right.
+Statistics + Computer Science at the University of Chicago. 
 
 Currently building RL environments and training/evaluation infrastructure at Maingen (YC S26).
 
